@@ -11,5 +11,3 @@ Square2 ← {
   (4=≠)◶⟨⟨⟩,r⟩r
 }
 •Show -⟜1≠⍷∧¨∾´{𝕩⊸Square2¨𝕩⊸{a‿b𝕊c‿d:d>b}¨⊸/p}¨p # 2nd star
-
-
